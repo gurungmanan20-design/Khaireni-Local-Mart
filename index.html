@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#14532d">
+  <title>Khaireni Local Mart</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">🛒 Khaireni Local Mart</div>
+  <div class="sub">Your neighbourhood shops, one place.</div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Welcome to Khaireni Local Mart</h1>
+    <p>Shop from nearby stores in Abu Khaireni.</p>
+  </section>
+  <section class="panel" id="authPanel">
+    <h2>Login or create account</h2>
+    <div class="grid">
+      <label>Email<input id="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
+      <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="At least 6 characters"></label>
+    </div>
+    <div class="actions">
+      <button id="loginBtn">Login</button>
+      <button id="registerBtn" class="secondary">Create customer account</button>
+    </div>
+    <p class="hint">Shopkeepers: create a customer account first, then submit a shop application from your dashboard.</p>
+    <p id="authMessage" class="message" aria-live="polite"></p>
+  </section>
+
+  <section class="panel hidden" id="dashboard">
+    <div class="dashhead">
+      <div><h2>Your dashboard</h2><p id="userEmail"></p></div>
+      <button id="logoutBtn" class="secondary">Logout</button>
+    </div>
+    <div class="tabs">
+      <button class="tab active" data-tab="shops">Nearby shops</button>
+      <button class="tab" data-tab="application">Shopkeeper application</button>
+      <button class="tab" data-tab="orders">My orders</button>
+    </div>
+    <div id="shopsTab">
+      <h3>Approved shops</h3>
+      <div id="shopsList" class="cards"><p class="hint">Loading shops…</p></div>
+    </div>
+    <div id="applicationTab" class="hidden">
+      <h3>Apply to register your shop</h3>
+      <label>Shop name<input id="shopName" placeholder="e.g. Khaireni Fresh Mart"></label>
+      <label>Shop address<input id="shopAddress" placeholder="Area / street, Abu Khaireni"></label>
+      <label>Contact number<input id="shopPhone" inputmode="tel" placeholder="98XXXXXXXX"></label>
+      <label>What do you sell?<textarea id="shopDescription" placeholder="Groceries, vegetables, household items…"></textarea></label>
+      <button id="applyBtn">Submit shop application</button>
+      <p id="applicationMessage" class="message" aria-live="polite"></p>
+      <p class="hint">Applications must be reviewed and approved by the app administrator before a shop appears publicly.</p>
+    </div>
+    <div id="ordersTab" class="hidden">
+      <h3>My orders</h3>
+      <div id="ordersList"><p class="hint">Your orders will appear here after checkout is added.</p></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>How this first version works</h2>
+    <ul>
+      <li>Customers can create accounts and sign in.</li>
+      <li>Shopkeepers can submit a shop application.</li>
+      <li>Only approved shops are shown in the public shop list.</li>
+      <li>Product catalogue, cart, checkout and payment integration are the next build steps.</li>
+    </ul>
+  </section>
+</main>
+<footer>Khaireni Local Mart · Abu Khaireni, Tanahun, Nepal</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
