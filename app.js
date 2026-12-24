@@ -6,7 +6,9 @@ import {
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
   signOut,
-  onAuthStateChanged
+onAuthStateChanged,
+sendPasswordResetEmail
+
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 
 import {
