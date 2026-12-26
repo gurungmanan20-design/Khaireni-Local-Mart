@@ -263,7 +263,7 @@ document.querySelectorAll(".tab").forEach((button) => {
     document.getElementById("shopsTab").classList.add("hidden");
     document.getElementById("applicationTab").classList.add("hidden");
     document.getElementById("ordersTab").classList.add("hidden");
-
+document.getElementById("productsTab").classList.add("hidden");
     document.getElementById(
       button.dataset.tab + "Tab"
     ).classList.remove("hidden");
