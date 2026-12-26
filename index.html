@@ -56,7 +56,26 @@
   <div id="productsTab" class="hidden">
   <h3>Products</h3>
   <p>Browse products from nearby shops.</p>
-  <div id="productsList" class="cards">
+ <h3>Add New Product</h3>
+
+<label>Product Name
+  <input id="productName" placeholder="e.g. Rice">
+</label>
+
+<label>Price (Rs.)
+  <input id="productPrice" type="number" placeholder="100">
+</label>
+
+<label>Category
+  <input id="productCategory" placeholder="e.g. Grocery">
+</label>
+
+<label>Stock Quantity
+  <input id="productStock" type="number" placeholder="20">
+</label>
+
+<button id="addProductBtn">Add Product</button>
+<p id="productMessage"></p> <div id="productsList" class="cards">
     No products available yet.
   </div>
 </div>  <div id="applicationTab" class="hidden">
