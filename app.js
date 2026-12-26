@@ -44,7 +44,24 @@ const emailInput = document.getElementById("email");
 const passwordInput = document.getElementById("password");
 const loginBtn = document.getElementById("loginBtn");
 const registerBtn = document.getElementById("registerBtn");
-const logoutBtn = document.getElementById("logoutBtn");
+const forgotPasswordBtn = document.getElementById("forgotPasswordBtn");
+const resetMessage = document.getElementById("resetMessage");
+
+forgotPasswordBtn.addEventListener("click", async () => {
+  const email = emailInput.value.trim();
+
+  if (!email) {
+    resetMessage.textContent = "Please enter your email first.";
+    return;
+  }
+
+  try {
+    await sendPasswordResetEmail(auth, email);
+    resetMessage.textContent = "Password reset link sent! Check your email.";
+  } catch (error) {
+    resetMessage.textContent = error.message;
+  }
+});const logoutBtn = document.getElementById("logoutBtn");
 const authPanel = document.getElementById("authPanel");
 const dashboard = document.getElementById("dashboard");
 const authMessage = document.getElementById("authMessage");
